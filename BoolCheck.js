@@ -1,3 +1,3 @@
 function booWho(value) {
-  // TODO: return true only for boolean primitives
+  return typeof value === 'boolean';
 }
